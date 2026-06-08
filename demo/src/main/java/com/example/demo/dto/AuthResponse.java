@@ -7,7 +7,7 @@ import lombok.NoArgsContructor;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-public class AurhResponse {
+public class AuthResponse {
     private String token;
     @Builder.Default
     private String type= "Bearer";
